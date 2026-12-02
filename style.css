@@ -543,21 +543,17 @@ body {
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
-/* Jarak Orbit untuk 4 kartu agar saling berdekatan namun tetap nyaman dilihat */
+/* Jarak Orbit untuk 3 kartu agar seimbang (masing-masing 120 derajat) */
 .item1 {
     transform: rotateY(0deg) translateZ(170px);
 }
 
 .item2 {
-    transform: rotateY(90deg) translateZ(170px);
+    transform: rotateY(120deg) translateZ(170px);
 }
 
 .item3 {
-    transform: rotateY(180deg) translateZ(170px);
-}
-
-.item4 {
-    transform: rotateY(270deg) translateZ(170px);
+    transform: rotateY(240deg) translateZ(170px);
 }
 
 /* =========================================
@@ -1070,21 +1066,17 @@ body {
         font-size: 0.95rem;
     }
 
-    /* Menyesuaikan jarak orbit di HP untuk 4 kartu */
+    /* Menyesuaikan jarak orbit di HP untuk 3 kartu */
     .item1 {
         transform: rotateY(0deg) translateZ(140px);
     }
 
     .item2 {
-        transform: rotateY(90deg) translateZ(140px);
+        transform: rotateY(120deg) translateZ(140px);
     }
 
     .item3 {
-        transform: rotateY(180deg) translateZ(140px);
-    }
-
-    .item4 {
-        transform: rotateY(270deg) translateZ(140px);
+        transform: rotateY(240deg) translateZ(140px);
     }
 
     #main-content {
@@ -1293,16 +1285,17 @@ body {
 }
 
 #pin-input {
-    width: 80%;
+    width: 100%;
     padding: 12px;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     text-align: center;
     border-radius: 10px;
     border: none;
     outline: none;
     background: rgba(255, 255, 255, 0.1);
     color: #fff;
-    letter-spacing: 15px;
+    letter-spacing: 6px;
+    text-indent: 6px;
     margin-bottom: 20px;
     transition: all 0.3s ease;
 }
@@ -1743,24 +1736,24 @@ body {
     z-index: 1;
     background: linear-gradient(
         180deg,
-        #fffbfd 0%,
-        #ffe3ed 28%,
-        #ffb8cf 62%,
-        #f28db0 88%,
-        #e07298 100%
+        #fffdf8 0%,
+        #f5e1c0 28%,
+        #dfb274 62%,
+        #c38b47 88%,
+        #966227 100%
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     paint-order: stroke fill;
-    -webkit-text-stroke: 3.5px #fff6f9;
+    -webkit-text-stroke: 3.5px #fdf4e6;
     filter:
-        drop-shadow(0 2px 0 #d9829f)
-        drop-shadow(0 4px 6px rgba(90, 25, 50, 0.35));
+        drop-shadow(0 2px 0 #8a5624)
+        drop-shadow(0 4px 6px rgba(45, 22, 10, 0.45));
 }
 
 .number-candle {
-    filter: drop-shadow(0 0 10px rgba(255, 182, 205, 0.28));
+    filter: drop-shadow(0 0 10px rgba(224, 178, 114, 0.32));
 }
 
 /* API LILIN REALISTIS & LEMBUT */
@@ -1782,7 +1775,7 @@ body {
     width: 34px;
     height: 38px;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 205, 110, 0.45) 0%, rgba(255, 140, 170, 0.18) 55%, transparent 75%);
+    background: radial-gradient(circle, rgba(255, 205, 110, 0.48) 0%, rgba(215, 150, 80, 0.18) 55%, transparent 75%);
     pointer-events: none;
 }
 
@@ -1891,27 +1884,27 @@ body {
     z-index: 2;
 }
 
-/* --- TINGKAT ATAS --- */
+/* --- TINGKAT ATAS (COKLAT SUSU) --- */
 .cake-tier-top {
     position: relative;
     width: 156px;
     height: 60px;
     background: linear-gradient(
         90deg,
-        #ecd4dc 0%,
-        #fffaf7 24%,
-        #fff6f2 58%,
-        #f4dfe6 84%,
-        #dfc1cc 100%
+        #8e6041 0%,
+        #c89b78 24%,
+        #bd8d69 58%,
+        #a37352 84%,
+        #7a4f33 100%
     );
     border-radius: 12px 12px 16px 16px / 7px 7px 10px 10px;
     box-shadow:
-        inset 0 -5px 10px rgba(190, 120, 145, 0.18),
-        0 6px 14px rgba(55, 15, 35, 0.25);
+        inset 0 -5px 10px rgba(65, 32, 14, 0.28),
+        0 6px 14px rgba(30, 14, 6, 0.35);
     z-index: 4;
 }
 
-/* Permukaan elips glaze atas */
+/* Permukaan elips dark chocolate ganache atas */
 .tier-top-surface {
     position: absolute;
     top: -9px;
@@ -1919,12 +1912,12 @@ body {
     width: 100%;
     height: 19px;
     border-radius: 50%;
-    background: radial-gradient(ellipse at 42% 38%, #ffe9f0 0%, #ffc2d4 58%, #f39ab6 100%);
-    box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.7);
+    background: radial-gradient(ellipse at 42% 38%, #7b4a2e 0%, #58311b 58%, #3c1e0e 100%);
+    box-shadow: inset 0 2px 4px rgba(255, 224, 190, 0.28);
     z-index: 2;
 }
 
-/* Lelehan glaze stroberi */
+/* Lelehan glaze dark chocolate */
 .tier-drips-svg {
     position: absolute;
     top: 0;
@@ -1932,10 +1925,10 @@ body {
     width: 100%;
     height: 32px;
     z-index: 3;
-    filter: drop-shadow(0 2px 2px rgba(175, 85, 115, 0.22));
+    filter: drop-shadow(0 2px 2px rgba(45, 20, 8, 0.35));
 }
 
-/* Krim & stroberi mungil di puncak kue */
+/* Krim mocha & bola truffle coklat di puncak kue */
 .cake-top-berries {
     position: absolute;
     top: -13px;
@@ -1959,96 +1952,67 @@ body {
     width: 13px;
     height: 11px;
     border-radius: 50% 50% 42% 42%;
-    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fff1f5 65%, #e8cad4 100%);
-    box-shadow: 0 2px 3px rgba(120, 50, 75, 0.2);
+    background: radial-gradient(circle at 35% 30%, #fff7ee 0%, #ebd2b8 65%, #c29b77 100%);
+    box-shadow: 0 2px 3px rgba(55, 28, 12, 0.3);
 }
 
+/* Bola coklat truffle (pengganti stroberi) */
 .mini-berry {
     position: relative;
     display: block;
     width: 13px;
-    height: 14px;
-    background: radial-gradient(circle at 35% 35%, #ff8da6 0%, #e83a62 58%, #b51d42 100%);
-    border-radius: 46% 46% 52% 52% / 38% 38% 62% 62%;
-    box-shadow: 0 2px 4px rgba(110, 20, 45, 0.3);
+    height: 13px;
+    background: radial-gradient(circle at 32% 30%, #8d5b3c 0%, #4d2915 58%, #2a1308 100%);
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(25, 10, 4, 0.45);
 }
 
-/* Daun kecil di atas stroberi */
+/* Aksen serpihan emas kecil di atas truffle coklat */
 .mini-berry::before {
     content: '';
     position: absolute;
-    top: -3px;
+    top: 2px;
     left: 50%;
-    transform: translateX(-50%);
-    width: 9px;
-    height: 4px;
-    background: #6abf7b;
-    border-radius: 50% 50% 10% 10%;
+    transform: translateX(-50%) rotate(-15deg);
+    width: 5px;
+    height: 2.5px;
+    background: linear-gradient(90deg, #f8df9c, #c99640);
+    border-radius: 2px;
 }
 
-/* Pita Coquette di tengah tingkat atas */
-.cake-ribbon-bow {
+/* Plakat coklat minimalis & aksen emas di tengah tingkat atas */
+.cake-choco-plaque {
     position: absolute;
     bottom: 11px;
     left: 50%;
     transform: translateX(-50%);
-    width: 34px;
-    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    background: linear-gradient(135deg, #4f2b17, #33190c);
+    border: 1px solid rgba(232, 195, 132, 0.78);
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(25, 10, 4, 0.42);
     z-index: 5;
 }
 
-.bow-loop {
-    position: absolute;
-    top: 2px;
-    width: 14px;
-    height: 10px;
-    background: linear-gradient(135deg, #ffb6c9, #eb6b92);
-    border-radius: 50% 50% 45% 45%;
-    box-shadow: 0 2px 4px rgba(140, 45, 75, 0.28);
-}
-
-.bow-loop.left {
-    left: 2px;
-    transform: rotate(-14deg);
-}
-
-.bow-loop.right {
-    right: 2px;
-    transform: rotate(14deg);
-}
-
-.bow-tail {
-    position: absolute;
-    top: 9px;
-    width: 4px;
-    height: 13px;
-    background: linear-gradient(180deg, #eb6b92, #ffb6c9);
-    border-radius: 2px;
-}
-
-.bow-tail.left {
-    left: 11px;
-    transform: rotate(22deg);
-}
-
-.bow-tail.right {
-    right: 11px;
-    transform: rotate(-22deg);
-}
-
-.bow-knot {
-    position: absolute;
-    top: 4px;
-    left: 50%;
-    transform: translateX(-50%);
+.plaque-line {
     width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: radial-gradient(circle at 35% 35%, #ffe5ed, #e8658e);
-    box-shadow: 0 1px 3px rgba(100, 25, 50, 0.35);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e8c384, transparent);
 }
 
-/* Untaian mutiara krim di pertemuan 2 tingkat */
+.plaque-text {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.56rem;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: #f4d89e;
+    line-height: 1;
+}
+
+/* Untaian krim mocha di pertemuan 2 tingkat */
 .tier-seam-pearls {
     position: absolute;
     bottom: -5px;
@@ -2064,11 +2028,11 @@ body {
     width: 13px;
     height: 10px;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fff2f6 62%, #dfb9c6 100%);
-    box-shadow: 0 2px 3px rgba(110, 45, 68, 0.22);
+    background: radial-gradient(circle at 35% 30%, #fff6ec 0%, #e5c8ab 62%, #b68c67 100%);
+    box-shadow: 0 2px 3px rgba(55, 25, 10, 0.3);
 }
 
-/* --- TINGKAT BAWAH --- */
+/* --- TINGKAT BAWAH (COKLAT SUSU HANGAT) --- */
 .cake-tier-bottom {
     position: relative;
     width: 224px;
@@ -2076,16 +2040,16 @@ body {
     margin-top: -6px;
     background: linear-gradient(
         90deg,
-        #dba4b7 0%,
-        #ffe3ec 25%,
-        #ffd4e2 58%,
-        #f2bacb 84%,
-        #cb8da2 100%
+        #7f5336 0%,
+        #bc8d6a 25%,
+        #ae7e5a 58%,
+        #966747 84%,
+        #6d4429 100%
     );
     border-radius: 14px 14px 16px 16px / 9px 9px 10px 10px;
     box-shadow:
-        inset 0 -6px 12px rgba(155, 75, 102, 0.22),
-        0 8px 18px rgba(0, 0, 0, 0.38);
+        inset 0 -6px 12px rgba(55, 25, 10, 0.28),
+        0 8px 18px rgba(0, 0, 0, 0.42);
     z-index: 3;
 }
 
@@ -2097,12 +2061,12 @@ body {
     width: 100%;
     height: 22px;
     border-radius: 50%;
-    background: radial-gradient(ellipse at 50% 45%, #ffdbe7 0%, #f7b8cc 68%, #e49bb2 100%);
-    box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.55);
+    background: radial-gradient(ellipse at 50% 45%, #cfa482 0%, #b1825e 68%, #8d5f3e 100%);
+    box-shadow: inset 0 2px 5px rgba(255, 236, 214, 0.35);
     z-index: 1;
 }
 
-/* Renda krim vintage di tingkat bawah */
+/* Dekorasi garis minimalis di tingkat bawah */
 .tier-garland-svg {
     position: absolute;
     top: 12px;
@@ -2112,7 +2076,7 @@ body {
     z-index: 3;
 }
 
-/* Untaian mutiara krim dasar kue */
+/* Untaian krim mocha dasar kue */
 .tier-base-pearls {
     position: absolute;
     bottom: -4px;
@@ -2128,11 +2092,11 @@ body {
     width: 14px;
     height: 10px;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fff0f5 60%, #dbb2c0 100%);
-    box-shadow: 0 2px 3px rgba(90, 30, 52, 0.25);
+    background: radial-gradient(circle at 35% 30%, #fff6ec 0%, #e4c6a8 60%, #b08560 100%);
+    box-shadow: 0 2px 3px rgba(45, 20, 8, 0.32);
 }
 
-/* --- PIRING PENYANGGA KUE PORSELEN (CAKE STAND) --- */
+/* --- PIRING PENYANGGA KUE (DARK CERAMIC & GOLD RIM) --- */
 .cake-stand {
     position: relative;
     display: flex;
@@ -2146,18 +2110,18 @@ body {
     width: 262px;
     height: 20px;
     border-radius: 50%;
-    background: linear-gradient(180deg, #ffffff 0%, #f9edf1 55%, #d6bcc6 100%);
-    border: 1.5px solid rgba(240, 205, 165, 0.75);
+    background: linear-gradient(180deg, #4b3b34 0%, #312520 55%, #1d1512 100%);
+    border: 1.5px solid rgba(224, 186, 122, 0.8);
     box-shadow:
-        0 6px 16px rgba(0, 0, 0, 0.48),
-        inset 0 2px 4px rgba(255, 255, 255, 0.9);
+        0 6px 16px rgba(0, 0, 0, 0.55),
+        inset 0 2px 4px rgba(255, 232, 200, 0.2);
 }
 
 .stand-pillar {
     width: 34px;
     height: 16px;
     margin-top: -3px;
-    background: linear-gradient(90deg, #cbb0ba 0%, #fff8fa 45%, #bfa2ad 100%);
+    background: linear-gradient(90deg, #1d1512 0%, #4a3a33 45%, #18110e 100%);
     clip-path: polygon(18% 0%, 82% 0%, 100% 100%, 0% 100%);
 }
 
@@ -2166,12 +2130,12 @@ body {
     height: 13px;
     margin-top: -3px;
     border-radius: 50%;
-    background: linear-gradient(180deg, #fff9fb 0%, #e8d4dc 65%, #bfa2ad 100%);
-    border: 1px solid rgba(240, 205, 165, 0.6);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    background: linear-gradient(180deg, #463730 0%, #2a201c 65%, #18110e 100%);
+    border: 1px solid rgba(224, 186, 122, 0.65);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
 }
 
-/* Glow lembut di bawah cake stand */
+/* Glow lembut keemasan di bawah cake stand */
 .cake-container::after {
     content: '';
     position: absolute;
@@ -2180,7 +2144,7 @@ body {
     transform: translateX(-50%);
     width: 270px;
     height: 55px;
-    background: radial-gradient(ellipse, rgba(255, 182, 193, 0.2), transparent 70%);
+    background: radial-gradient(ellipse, rgba(218, 168, 108, 0.24), transparent 70%);
     border-radius: 50%;
     z-index: 0;
 }
@@ -2868,7 +2832,7 @@ body {
     text-align: right;
     opacity: 0;
     transform: translateY(10px);
-    transition: opacity 0.8s ease 1.55s, transform 0.8s ease 1.55s;
+    transition: opacity 0.8s ease 1.02s, transform 0.8s ease 1.02s;
 }
 
 .signoff-label {
@@ -2953,5 +2917,107 @@ body {
 
     .signoff-name {
         font-size: 1.8rem;
+    }
+}
+
+/* =========================================
+   SPECIAL VIDEO MEMORY (Di Bawah Core Memories)
+========================================= */
+.memory-video-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.memory-video-card {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(255, 182, 193, 0.35);
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.45),
+        0 0 25px rgba(255, 182, 193, 0.16);
+}
+
+.memory-video-wrapper {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.memory-video {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(84vw, 480px);
+    max-height: 65vh;
+    border-radius: 15px;
+    background: #050214;
+}
+
+.video-mute-btn {
+    position: absolute;
+    bottom: 14px;
+    right: 14px;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(12, 8, 28, 0.68);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #ffffff;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    transition: all 0.25s ease;
+}
+
+.video-mute-btn:hover {
+    background: rgba(255, 182, 193, 0.25);
+    border-color: #ffb6c1;
+    transform: translateY(-1px);
+}
+
+.video-mute-btn:active {
+    transform: scale(0.96);
+}
+
+.video-mute-btn.is-unmuted {
+    background: rgba(255, 141, 168, 0.32);
+    border-color: #ffb6c1;
+    color: #fff5f8;
+    box-shadow: 0 4px 16px rgba(255, 141, 168, 0.35);
+}
+
+@media (max-width: 600px) {
+    .memory-video-card {
+        padding: 8px;
+        border-radius: 18px;
+    }
+
+    .memory-video {
+        max-width: 86vw;
+        max-height: 60vh;
+        border-radius: 12px;
+    }
+
+    .video-mute-btn {
+        bottom: 10px;
+        right: 10px;
+        padding: 7px 12px;
+        font-size: 0.75rem;
     }
 }
